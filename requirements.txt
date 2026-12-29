@@ -1,0 +1,6 @@
+# Smart Stock Management System - libraries
+# Tested with: Python 3.12, pandas 3.0, openpyxl 3.1, matplotlib 3.11 (pillow comes with matplotlib)
+pandas
+openpyxl
+matplotlib
+pillow

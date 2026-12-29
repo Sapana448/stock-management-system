@@ -1,0 +1,27 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Your shop's real data and everything the program creates (never put these on GitHub)
+data/*.xlsx
+data/planted_errors.txt
+backups/
+logs/
+reports/
+
+# Excel temporary files
+~$*.xlsx
+.env
+# Django
+webapp/db.sqlite3
+webapp/media/
+webapp/staticfiles/
+
+# Testing and logs
+.pytest_cache/
+.coverage
+*.log
+
+# IDE
+.idea/
